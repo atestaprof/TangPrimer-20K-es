@@ -1,13 +1,71 @@
+# ==========================================
+# Gowin EDA (IDE / Synthesis / PnR)
+# ==========================================
+impl/
 *.gprj.user
-.vscode/
-*style.css
-*rtl_parser.result
-*rtl_parser_arg.json
-*_syn_resource.html
-*_syn_rsc.xml
-*_syn.rpt.html
-*impl/temp/
-*gwsynthesis/
-*pnr/
-*_tb*
-*_tmp.v
+*.fs
+*.bin
+*.posp
+*.rpt.html
+*.rpt.txt
+*.pin.html
+*.tr.html
+*.vg
+*.vo
+*.sdf
+*.sdo
+*.log
+*.tmp
+temp/
+pnr/
+gwsynthesis/
+
+# ==========================================
+# OSS CAD Suite (Yosys / nextpnr / gowin_pack)
+# ==========================================
+build/
+out/
+*.json
+!package.json
+!settings.json
+*.pnr.json
+*.pack
+*.bit
+*.asc
+*.dot
+*.svg
+
+# ==========================================
+# Simulación (Icarus Verilog / GHDL / GTKWave)
+# ==========================================
+*.vvp
+*.vcd
+*.fst
+*.ghw
+*.cf
+*.o
+work-obj*.cf
+e~*.o
+sim_build/
+obj_dir/
+
+# ==========================================
+# Editores y Herramientas (VS Code / TerosHDL)
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.teroshdl/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Sistemas Operativos (Omarchy / Win11 / macOS)
+# ==========================================
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
