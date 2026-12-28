@@ -247,3 +247,37 @@ The reset pin on primer 20K is `T10`
 | ----- | ------ | --- | ------ | ------ | --- |
 | PA_EN | output | R16 | HP_DIN | output | P15 |
 | HP_WS | output | P16 | HP_BCK | output | N15 |
+
+# TangPrimer-20K-es
+
+Fork en español del repositorio oficial [`sipeed/TangPrimer-20K-example`](https://github.com/sipeed/TangPrimer-20K-example), adaptado y documentado para el desarrollo de sistemas digitales en la FPGA **Sipeed Tang Primer 20K (versión Dock)**.
+
+Diseñado para trabajar de forma sincronizada y sin conflictos entre **Omarchy Linux** y **Windows 11**, soportando tanto el flujo propietario (**Gowin EDA**) como el flujo de código abierto (**OSS CAD Suite**).
+
+---
+
+## Especificaciones de Hardware (Tang Primer 20K Dock)
+
+| Componente | Especificación |
+| :--- | :--- |
+| **FPGA** | Gowin GW2A-LV18PG256C8/I7 (20K LUTs) |
+| **Placa Base** | Tang Primer 20K Dock (Rev. 3709) |
+| **Memoria** | 128 MB DDR3 integrada en el módulo Core |
+| **Depurador / Programador** | USB-JTAG y USB-UART integrado (BL702) |
+| **Periféricos en Dock** | 5 botones (`S0–S4`), DIP switch (`SW3`), LEDs, HDMI, Ethernet, DVP (cámara), RGB LCD, 4 conectores PMOD |
+
+---
+
+## Estructura de Carpetas
+
+```text
+TangPrimer-20K-es/
+├── Cam2HDMI/          # Captura de cámara DVP con salida HDMI (Dock)
+├── Cam2lcd/           # Captura de cámara DVP hacia pantalla LCD (Dock)
+├── DDR-test/          # Pruebas de lectura/escritura en memoria DDR3
+├── Ethernet/          # Ejemplos de comunicación Ethernet UDP en Verilog
+├── HDMI/              # Generación de señal de video HDMI
+├── practicas/         # (Personal) Diseños propios en Verilog/VHDL y testbenches
+├── .gitattributes     # Normalización de saltos de línea (LF en Linux / CRLF en .bat)
+├── .gitignore         # Exclusión de artefactos de Gowin EDA, OSS CAD y simulación
+└── README.md          # Documentación principal en español
