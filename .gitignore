@@ -69,3 +69,13 @@ Thumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 *.lnk
+
+# ==========================================
+# Documentación local, Caché RAG y Herramientas Python
+# ==========================================
+MANUALES_USUARIO/
+.rag_cache/
+.venv/
+__pycache__/
+*.pyc
+pyghidra_mcp_projects/
